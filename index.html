@@ -145,6 +145,11 @@ footer{background:var(--black);color:rgba(238,236,222,.7)}
   .card{padding:22px}
   .side{gap:20px}
 }
+/* layout without dashboard sections */
+.cols{flex-direction:column;align-items:stretch}
+.main{flex:none}
+.side{flex:none;max-width:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+@media (max-width:900px){.side{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -185,34 +190,7 @@ footer{background:var(--black);color:rgba(238,236,222,.7)}
 
   <div class="cols">
     <div class="main">
-      <section aria-labelledby="gl">
-        <div class="sh"><div><div class="eyebrow">Daily checks</div><h2 id="gl" class="serif">Document control at a glance</h2></div><span class="note">Live counts coming soon</span></div>
-        <div class="glance">
-          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.1.%20IN" target="_top">
-            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linejoin="round"><path d="M3.5 6.5h17v11h-17z"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
-            <span class="gl">Open correspondence</span><span class="gd">Letters received and awaiting a reply</span><span class="gf">9.1 In →</span></a>
-          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/10.%20Authority%20submissions%20%26%20Approvals" target="_top">
-            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linecap="round"><circle cx="12.5" cy="12.5" r="7.5"/><path d="M12.5 8.5v4.5l3 1.8"/><path d="M5 5.5 3 7.5"/></svg>
-            <span class="gl">Awaiting approval</span><span class="gd">Submissions with the client or authorities</span><span class="gf">10. Approvals →</span></a>
-          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/03.%20Design" target="_top">
-            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linejoin="round"><path d="M6.5 3.5h8l3.5 3.5v13.5h-11.5z"/><path d="M14.5 3.5v3.5h3.5"/><path d="M9 11h6.5M9 14h6.5M9 17h4"/></svg>
-            <span class="gl">Design reviews</span><span class="gd">Drawings issued for comment</span><span class="gf">03. Design →</span></a>
-          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.4.%20DOCUMENT%20REGISTERS" target="_top">
-            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linecap="round"><path d="M18.5 8a7.5 7.5 0 1 0 .9 6"/><path d="M19.5 4.5V8.5h-4"/><path d="M12 8v4.5"/></svg>
-            <span class="gl">Overdue responses</span><span class="gd">Tracked in the document registers</span><span class="gf">9.4 Registers →</span></a>
-        </div>
-      </section>
 
-      <section aria-labelledby="ri">
-        <div class="sh"><div><div class="eyebrow">Latest</div><h2 id="ri" class="serif">Recently issued</h2></div><a class="lnk" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top">View all</a></div>
-        <div class="rec">
-          <p>The newest files appear at the top of the Documents library as soon as they are filed in any project folder.</p>
-          <div class="btns">
-            <a class="btn" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top">Latest documents</a>
-            <a class="btn2" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.2.%20OUT" target="_top">Outgoing letters</a>
-          </div>
-        </div>
-      </section>
 
       <section aria-labelledby="wf">
         <div class="sh"><div><div class="eyebrow">Process</div><h2 id="wf" class="serif">Document approval route</h2></div></div>
