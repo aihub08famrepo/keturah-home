@@ -25,13 +25,13 @@ nav a{color:var(--char);padding:8px 0;border-bottom:1px solid transparent}
 nav a:hover,nav a.on{color:var(--black);border-bottom-color:var(--gold)}
 
 /* hero */
-.hero{background:var(--black);color:var(--ivory);position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border:1px solid rgba(238,236,222,.12);border-radius:50%}
-.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:360px;height:360px;border:1px solid rgba(154,144,108,.22);border-radius:50%}
+.hero{background:#000 url("hero.webp") center 40%/cover no-repeat;color:var(--ivory);position:relative;overflow:hidden;min-height:clamp(460px,72vh,760px);display:flex;align-items:flex-end}.hero>.wrap{width:100%}.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.22) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.5) 64%,rgba(0,0,0,.86) 100%),linear-gradient(90deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 60%)}.hero .cap{position:absolute;right:clamp(16px,4vw,48px);top:22px;z-index:1;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(238,236,222,.75)}
+.hero:after{display:none;content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border:1px solid rgba(238,236,222,.12);border-radius:50%}
+.hero:before{display:none;content:"";position:absolute;right:-40px;top:-40px;width:360px;height:360px;border:1px solid rgba(154,144,108,.22);border-radius:50%}
 .hr{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:40px;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(44px,6vw,80px)}
-.hero h1{margin:18px 0 20px;font-size:clamp(32px,4.4vw,60px);line-height:1.12;letter-spacing:.01em;color:#fff}
-.hero h1 em{font-style:italic;color:var(--sage)}
-.lead{margin:0;max-width:640px;font-size:15px;font-weight:300;line-height:1.75;color:rgba(238,236,222,.82)}
+.hero h1{text-shadow:0 2px 24px rgba(0,0,0,.45);margin:18px 0 20px;font-size:clamp(32px,4.4vw,60px);line-height:1.12;letter-spacing:.01em;color:#fff}
+.hero .eyebrow{color:#E3D9B4;text-shadow:0 1px 10px rgba(0,0,0,.6)}.hero h1 em{font-style:italic;color:var(--sage)}
+.lead{text-shadow:0 1px 12px rgba(0,0,0,.5);margin:0;max-width:640px;font-size:15px;font-weight:300;line-height:1.75;color:rgba(238,236,222,.82)}
 .srch{flex:0 1 460px;display:flex;flex-direction:column;gap:12px}
 .srch label{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--sage)}
 .sb{display:flex;border:1px solid rgba(238,236,222,.35)}
@@ -181,6 +181,8 @@ footer{background:var(--black);color:rgba(238,236,222,.7)}
 </header>
 
 <section class="hero">
+  <div class="shade" aria-hidden="true"></div>
+  <div class="cap">Keturah Reserve · Dubai</div>
   <div class="wrap hr">
     <div style="flex:999 1 560px;min-width:0">
       <div class="eyebrow">Project Management Consultancy</div>
