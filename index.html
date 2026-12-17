@@ -3,78 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keturah Reserve – Repository home</title>
+<title>Keturah PMC – Document Repository</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+:root{--black:#000;--char:#474A4D;--gold:#7F6127;--sage:#9A906C;--ivory:#EEECDE;--paper:#F7F6F2;--line:#DEDBCF;--ink:#1A1B1C;--muted:#5E6163}
 *{box-sizing:border-box}
-body{margin:0;background:#F4F2EE;font-family:'Reddit Sans',system-ui,sans-serif;color:#1C2320}
-a{color:#1F4A3D;text-decoration:none}a:hover{color:#123128;text-decoration:underline}
-.wrap{max-width:none;margin:0;padding:0 clamp(20px,4vw,72px)}
-header{background:#fff;border-bottom:1px solid #E2DED6}
-.hd{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;padding-top:18px;padding-bottom:18px}
-.logo{display:flex;align-items:center;gap:14px}
-.mark{width:44px;height:44px;border-radius:8px;background:#1F4A3D;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px}
-.sn{font-weight:600;font-size:20px}.ss{font-size:13px;color:#5C645F}
-nav{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto;font-size:14px;font-weight:500}
-nav a{padding:10px 12px;color:#3E4642}nav a.on{border-bottom:2px solid #1F4A3D;color:#1C2320}
-.hero{background:#1F4A3D;color:#fff}
-.hr{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;padding-top:56px;padding-bottom:48px}
-.kick{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#CFE0D8;font-weight:600}
-h1{margin:12px 0 14px;font-size:48px;line-height:1.08;font-weight:600}
-.lead{margin:0;font-size:17px;line-height:1.55;color:#E3EEE9;max-width:760px}
-.srch{flex:0 1 460px;display:flex;flex-direction:column;gap:8px}
-.srch label{font-size:13px;font-weight:600;color:#E3EEE9}
-.sb{display:flex;background:#fff;border-radius:8px;overflow:hidden}
-.sb input{flex:1;min-width:0;border:0;padding:14px 16px;font:inherit;font-size:15px;color:#1C2320}
-.sb button{border:0;background:#C9A66B;color:#1C2320;font:inherit;font-weight:600;padding:0 20px;min-height:48px;cursor:pointer}
-main.wrap{padding-top:40px;padding-bottom:64px;display:flex;flex-direction:column;gap:48px}
-h2{margin:0 0 18px;font-size:24px;font-weight:600}
-h3{margin:0;font-size:20px;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.tile{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E2DED6;border-radius:10px;padding:18px;color:#1C2320}
-.tile:hover{border-color:#1F4A3D;text-decoration:none;color:#1C2320}
-.ic{flex:none;width:40px;height:40px;border-radius:8px;background:#E6EFEA;display:flex;align-items:center;justify-content:center}
-.tn{font-weight:600;font-size:15px;display:block}.td{font-size:13px;line-height:1.45;color:#5C645F;display:block;margin-top:4px}
-.cols{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
-.main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
-@media (min-width:1000px){.side{max-width:440px}}
-.side{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:32px}
-.card{background:#fff;border:1px solid #E2DED6;border-radius:12px;padding:24px}
-.sub{margin:4px 0 20px;font-size:13px;color:#5C645F}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
-.badge{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#E6EFEA;color:#1F4A3D;white-space:nowrap}
-.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.g{display:flex;flex-direction:column;gap:10px;border:1px solid #E2DED6;border-radius:10px;padding:16px;color:#1C2320;border-top:4px solid var(--c)}
-.g:hover{text-decoration:none;color:#1C2320;background:#FAF9F7}
-.gi{width:36px;height:36px;border-radius:8px;background:var(--bg);display:flex;align-items:center;justify-content:center}
-.gl{font-size:15px;font-weight:600}.gd{font-size:13px;color:#5C645F;line-height:1.4}
-.gf{margin-top:auto;padding-top:10px;border-top:1px solid #ECE9E3;font-size:12px;font-weight:500;color:#1F4A3D}
-.empty{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;border:1px dashed #D5D0C6;border-radius:10px;background:#FAF9F7}
-.empty p{margin:0;font-size:14px;color:#4A524E;line-height:1.5}
-.btn{display:inline-block;background:#1F4A3D;color:#fff;font-weight:600;font-size:14px;padding:10px 16px;border-radius:8px}
-.btn:hover{color:#fff;text-decoration:none;background:#173a30}
-.btn2{display:inline-block;background:#fff;color:#1F4A3D;border:1px solid #1F4A3D;font-weight:600;font-size:14px;padding:9px 16px;border-radius:8px}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.steps li{border:1px solid #E2DED6;border-radius:8px;padding:16px}
-.num{width:28px;height:28px;border-radius:999px;background:#1F4A3D;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.st{font-weight:600;font-size:15px;margin-top:10px}.sw{font-size:13px;color:#5C645F;margin-top:4px;line-height:1.45}
-.person{display:flex;gap:12px;align-items:center}
-.av{flex:none;width:44px;height:44px;border-radius:999px;background:#E6EFEA;color:#1F4A3D;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
-.pn{font-weight:600;font-size:15px}.pr{font-size:13px;color:#5C645F;line-height:1.4}
-ul.rules{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:#3E4642}
-.ann{background:#FBF6EC;border-color:#EADCC0}
-footer{border-top:1px solid #E2DED6;background:#fff}
-.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;color:#5C645F;padding-top:20px;padding-bottom:20px}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);font-family:'Montserrat',system-ui,sans-serif;font-weight:400;color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Libre Baskerville','Baskerville','Times New Roman',serif;font-weight:400}
+.wrap{padding:0 clamp(20px,5vw,96px)}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--sage)}
+
+/* header */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.logo img{display:block;height:46px;width:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+nav a{color:var(--char);padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a.on{color:var(--black);border-bottom-color:var(--gold)}
+
+/* hero */
+.hero{background:var(--black);color:var(--ivory);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border:1px solid rgba(238,236,222,.12);border-radius:50%}
+.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:360px;height:360px;border:1px solid rgba(154,144,108,.22);border-radius:50%}
+.hr{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:40px;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(44px,6vw,80px)}
+.hero h1{margin:18px 0 20px;font-size:clamp(32px,4.4vw,60px);line-height:1.12;letter-spacing:.01em;color:#fff}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.lead{margin:0;max-width:640px;font-size:15px;font-weight:300;line-height:1.75;color:rgba(238,236,222,.82)}
+.srch{flex:0 1 460px;display:flex;flex-direction:column;gap:12px}
+.srch label{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--sage)}
+.sb{display:flex;border:1px solid rgba(238,236,222,.35)}
+.sb input{flex:1;min-width:0;border:0;background:transparent;padding:16px 18px;font:inherit;font-size:14px;color:#fff;outline:none}
+.sb input::placeholder{color:rgba(238,236,222,.55)}
+.sb button{border:0;background:var(--ivory);color:var(--black);font:inherit;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:0 24px;min-height:50px;cursor:pointer}
+.sb button:hover{background:#fff}
+.tag{margin-top:34px;font-size:13px;color:rgba(238,236,222,.6);font-style:italic}
+
+/* sections */
+main.wrap{padding-top:clamp(44px,5vw,72px);padding-bottom:clamp(48px,6vw,88px);display:flex;flex-direction:column;gap:clamp(48px,5vw,72px)}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:18px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.sh h2{margin:8px 0 0;font-size:clamp(24px,2.4vw,32px);color:var(--black)}
+.sh .note{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.lnk{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:3px}
+.lnk:hover{color:var(--black);border-color:var(--black)}
+
+/* folders */
+.folders{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.f{display:flex;flex-direction:column;gap:10px;padding:26px 24px 24px;background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:168px;transition:background .2s}
+.f:hover{background:var(--ivory)}
+.f .n{font-family:'Libre Baskerville',serif;font-size:30px;color:var(--gold);line-height:1}
+.f .t{font-size:15px;font-weight:500;color:var(--black);line-height:1.35}
+.f .d{font-size:12.5px;font-weight:400;color:var(--muted);line-height:1.6}
+.f .go{margin-top:auto;font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--char)}
+.f:hover .go{color:var(--gold)}
+
+/* columns */
+.cols{display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,64px);align-items:flex-start}
+.main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:clamp(48px,5vw,64px)}
+.side{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:28px}
+@media (min-width:1000px){.side{max-width:420px}}
+
+/* glance */
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--black)}
+.g{display:flex;flex-direction:column;gap:12px;padding:26px 22px 22px 0;margin-right:22px;border-right:1px solid var(--line)}
+.g:last-child{border-right:0;margin-right:0}
+.g svg{display:block}
+.g .gl{font-family:'Libre Baskerville',serif;font-size:18px;color:var(--black);line-height:1.3}
+.g .gd{font-size:12.5px;color:var(--muted);line-height:1.6}
+.g .gf{margin-top:auto;padding-top:8px;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.g:hover .gl{color:var(--gold)}
+
+/* recently issued */
+.rec{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:30px 32px;background:#fff;border:1px solid var(--line)}
+.rec p{margin:0;max-width:560px;font-size:14px;line-height:1.7;color:var(--char)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--black);color:var(--ivory);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:15px 22px}
+.btn:hover{background:var(--char)}
+.btn2{display:inline-block;border:1px solid var(--black);color:var(--black);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:14px 22px}
+.btn2:hover{background:var(--black);color:var(--ivory)}
+
+/* approval route */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.steps:before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:var(--line)}
+.steps li{position:relative;padding-right:24px}
+.num{position:relative;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--gold);color:var(--gold);font-family:'Libre Baskerville',serif;font-size:17px;display:flex;align-items:center;justify-content:center}
+.st{margin-top:18px;font-family:'Libre Baskerville',serif;font-size:18px;color:var(--black)}
+.sw{margin-top:6px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+
+/* side */
+.card{background:#fff;border:1px solid var(--line);padding:28px}
+.card h3{margin:8px 0 18px;font-size:20px;color:var(--black)}
+.person{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.person:first-of-type{border-top:0;padding-top:0}
+.av{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--sage);color:var(--gold);font-family:'Libre Baskerville',serif;font-size:14px;display:flex;align-items:center;justify-content:center}
+.pn{font-size:14px;font-weight:500;color:var(--black)}
+.pr{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.5}
+ol.rules{margin:0;padding:0;list-style:none;counter-reset:r}
+ol.rules li{counter-increment:r;display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6;color:var(--char)}
+ol.rules li:first-child{border-top:0;padding-top:0}
+ol.rules li:before{content:counter(r,decimal-leading-zero);font-family:'Libre Baskerville',serif;color:var(--gold);font-size:13px;flex:none;width:22px}
+.ann{background:var(--ivory);border-color:#E0DCC8}
+.ann p{margin:0;font-family:'Libre Baskerville',serif;font-style:italic;font-size:15px;line-height:1.7;color:var(--char)}
+
+footer{background:var(--black);color:rgba(238,236,222,.7)}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding-top:26px;padding-bottom:26px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.ft .q{font-family:'Libre Baskerville',serif;font-style:italic;text-transform:none;letter-spacing:.02em;font-size:13px;color:var(--sage)}
+
+@media (max-width:1400px){.folders{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:1000px){.folders{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.f.all{background:var(--black)}.f.all .n{color:var(--sage)}.f.all .t{color:#fff}.f.all .d{color:rgba(238,236,222,.7)}.f.all .go{color:var(--ivory)}.f.all:hover{background:var(--char)}
+/* tablet */
+@media (max-width:900px){
+  .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g:nth-child(2){border-right:0;margin-right:0}
+  .g:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  .steps:before{display:none}
+}
+/* phone: compact */
+@media (max-width:600px){
+  .logo img{height:36px}
+  nav{gap:2px 18px;font-size:10.5px;letter-spacing:.12em}
+  .hero:before,.hero:after{display:none}
+  .hr{gap:26px}
+  .lead{font-size:13.5px;line-height:1.65}
+  .tag{display:none}
+  .folders{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .f{min-height:0;padding:18px 14px;gap:6px}
+  .f .n{font-size:22px}
+  .f .t{font-size:13px}
+  .f .d,.f .go{display:none}
+  .g{padding:18px 12px 16px 0;margin-right:12px;gap:8px}
+  .g .gl{font-size:15px}
+  .g .gd{display:none}
+  .rec{padding:22px}
+  .rec p{font-size:13px}
+  .steps li{padding-right:12px}
+  .st{font-size:15px;margin-top:12px}
+  .card{padding:22px}
+  .side{gap:20px}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap hd">
-    <div class="logo">
-      <div class="mark">KR</div>
-      <div><div class="sn">Keturah Reserve – Repository</div><div class="ss">Project document control · Keturah PMC</div></div>
-    </div>
+    <a class="logo" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository" target="_top"><img src="data:image/png;base64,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" alt="Keturah PMC"></a>
     <nav aria-label="Site">
       <a class="on" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository" target="_top">Home</a>
       <a href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents" target="_top">Documents</a>
@@ -89,9 +165,10 @@ footer{border-top:1px solid #E2DED6;background:#fff}
 <section class="hero">
   <div class="wrap hr">
     <div style="flex:999 1 560px;min-width:0">
-      <div class="kick">Project Management Consultancy</div>
-      <h1>Keturah Reserve Document Repository</h1>
+      <div class="eyebrow">Project Management Consultancy</div>
+      <h1 class="serif">Keturah Reserve<br><em>Document Repository</em></h1>
       <p class="lead">The single controlled source for drawings, correspondence, transmittals and approvals issued between Keturah PMC and MAG Park Real Estate Development L.L.C-FZ.</p>
+      <div class="tag serif">Transformational Living By Design.</div>
     </div>
     <form class="srch" role="search" action="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/_layouts/15/search.aspx/siteall" method="get" target="_top">
       <label for="q">Find a document</label>
@@ -102,53 +179,43 @@ footer{border-top:1px solid #E2DED6;background:#fff}
 
 <main class="wrap">
   <section aria-labelledby="pf">
-    <h2 id="pf">Project folders</h2>
-    <div class="grid" id="folders"></div>
+    <div class="sh"><div><div class="eyebrow">Repository</div><h2 id="pf" class="serif">Project folders</h2></div><a class="lnk" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents" target="_top">Open library</a></div>
+    <div class="folders" id="folders"></div>
   </section>
 
   <div class="cols">
     <div class="main">
-      <section class="card" aria-labelledby="gl">
-        <div class="top">
-          <div><h3 id="gl">Document control at a glance</h3><p class="sub">Jump straight to the folders the team checks every day</p></div>
-          <span class="badge">Live counts coming soon</span>
-        </div>
+      <section aria-labelledby="gl">
+        <div class="sh"><div><div class="eyebrow">Daily checks</div><h2 id="gl" class="serif">Document control at a glance</h2></div><span class="note">Live counts coming soon</span></div>
         <div class="glance">
-          <a class="g" style="--c:#C9A66B;--bg:#F6EEDD" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.1.%20IN" target="_top">
-            <span class="gi"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg></span>
-            <span class="gl">Open correspondence</span><span class="gd">Letters received and awaiting a reply</span>
-            <span class="gf">9.1. IN →</span></a>
-          <a class="g" style="--c:#26406B;--bg:#E3E9F3" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/10.%20Authority%20submissions%20%26%20Approvals" target="_top">
-            <span class="gi"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#26406B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span class="gl">Awaiting approval</span><span class="gd">Submissions with the client or authorities</span>
-            <span class="gf">10. Authority submissions →</span></a>
-          <a class="g" style="--c:#1F4A3D;--bg:#E6EFEA" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/03.%20Design" target="_top">
-            <span class="gi"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="gl">Design reviews</span><span class="gd">Drawings issued for comment</span>
-            <span class="gf">03. Design →</span></a>
-          <a class="g" style="--c:#8A2A1F;--bg:#F6DEDB" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.4.%20DOCUMENT%20REGISTERS" target="_top">
-            <span class="gi"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A2A1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
-            <span class="gl">Overdue responses</span><span class="gd">Tracked in the document registers</span>
-            <span class="gf">9.4. Document registers →</span></a>
+          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.1.%20IN" target="_top">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linejoin="round"><path d="M3.5 6.5h17v11h-17z"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+            <span class="gl">Open correspondence</span><span class="gd">Letters received and awaiting a reply</span><span class="gf">9.1 In →</span></a>
+          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/10.%20Authority%20submissions%20%26%20Approvals" target="_top">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linecap="round"><circle cx="12.5" cy="12.5" r="7.5"/><path d="M12.5 8.5v4.5l3 1.8"/><path d="M5 5.5 3 7.5"/></svg>
+            <span class="gl">Awaiting approval</span><span class="gd">Submissions with the client or authorities</span><span class="gf">10. Approvals →</span></a>
+          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/03.%20Design" target="_top">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linejoin="round"><path d="M6.5 3.5h8l3.5 3.5v13.5h-11.5z"/><path d="M14.5 3.5v3.5h3.5"/><path d="M9 11h6.5M9 14h6.5M9 17h4"/></svg>
+            <span class="gl">Design reviews</span><span class="gd">Drawings issued for comment</span><span class="gf">03. Design →</span></a>
+          <a class="g" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.4.%20DOCUMENT%20REGISTERS" target="_top">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#474A4D" stroke-width="1" stroke-linecap="round"><path d="M18.5 8a7.5 7.5 0 1 0 .9 6"/><path d="M19.5 4.5V8.5h-4"/><path d="M12 8v4.5"/></svg>
+            <span class="gl">Overdue responses</span><span class="gd">Tracked in the document registers</span><span class="gf">9.4 Registers →</span></a>
         </div>
       </section>
 
-      <section class="card" aria-labelledby="ri">
-        <div class="top" style="margin-bottom:16px">
-          <h3 id="ri">Recently issued</h3>
-          <a href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top" style="font-size:14px;font-weight:500">View all documents</a>
-        </div>
-        <div class="empty">
-          <p>The newest files appear at the top of the Documents library as soon as they are uploaded to any project folder.</p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px">
-            <a class="btn" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top">Open latest documents</a>
+      <section aria-labelledby="ri">
+        <div class="sh"><div><div class="eyebrow">Latest</div><h2 id="ri" class="serif">Recently issued</h2></div><a class="lnk" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top">View all</a></div>
+        <div class="rec">
+          <p>The newest files appear at the top of the Documents library as soon as they are filed in any project folder.</p>
+          <div class="btns">
+            <a class="btn" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/Forms/AllItems.aspx?sortField=Modified&amp;isAscending=false" target="_top">Latest documents</a>
             <a class="btn2" href="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/09.%20Correspondence/9.2.%20OUT" target="_top">Outgoing letters</a>
           </div>
         </div>
       </section>
 
-      <section class="card" aria-labelledby="wf">
-        <h3 id="wf" style="margin-bottom:18px">Document approval route</h3>
+      <section aria-labelledby="wf">
+        <div class="sh"><div><div class="eyebrow">Process</div><h2 id="wf" class="serif">Document approval route</h2></div></div>
         <ol class="steps">
           <li><div class="num">1</div><div class="st">Prepared</div><div class="sw">Document Controller – Keturah PMC</div></li>
           <li><div class="num">2</div><div class="st">Endorsed</div><div class="sw">Omar Itani, Program Manager</div></li>
@@ -160,31 +227,32 @@ footer{border-top:1px solid #E2DED6;background:#fff}
 
     <aside class="side">
       <section class="card" aria-labelledby="kc">
-        <h3 id="kc" style="margin-bottom:16px">Key contacts</h3>
-        <div style="display:flex;flex-direction:column;gap:16px">
-          <div class="person"><div class="av">OI</div><div><div class="pn">Omar Itani</div><div class="pr">Program Manager – Keturah PMC</div></div></div>
-          <div class="person"><div class="av">TG</div><div><div class="pn">Mr. Talal Al Gaddah</div><div class="pr">MAG – SEVC</div></div></div>
-          <div class="person"><div class="av">GM</div><div><div class="pn">Lady Grace Muana</div><div class="pr">Document Controller – Keturah PMC</div></div></div>
-        </div>
+        <div class="eyebrow">People</div>
+        <h3 id="kc" class="serif">Key contacts</h3>
+        <div class="person"><div class="av">OI</div><div><div class="pn">Omar Itani</div><div class="pr">Program Manager – Keturah PMC</div></div></div>
+        <div class="person"><div class="av">TG</div><div><div class="pn">Mr. Talal Al Gaddah</div><div class="pr">MAG – SEVC</div></div></div>
+        <div class="person"><div class="av">GM</div><div><div class="pn">Lady Grace Muana</div><div class="pr">Document Controller – Keturah PMC</div></div></div>
       </section>
       <section class="card" aria-labelledby="bu">
-        <h3 id="bu" style="margin-bottom:8px">Before you upload</h3>
-        <ul class="rules">
+        <div class="eyebrow">Filing standard</div>
+        <h3 id="bu" class="serif">Before you upload</h3>
+        <ol class="rules">
           <li>Name files with the document number and revision</li>
           <li>Fill in the metadata: discipline, type, status, revision</li>
           <li>Issue outgoing letters through a transmittal</li>
-          <li>Superseded revisions move to the Archive folder</li>
-        </ul>
+          <li>Move superseded revisions to the Archive folder</li>
+        </ol>
       </section>
       <section class="card ann" aria-labelledby="an">
-        <h3 id="an" style="margin-bottom:8px">Announcements</h3>
-        <p style="margin:0;font-size:14px;line-height:1.6;color:#3E4642">The project folder structure (01–11) is now set up. Please file all Keturah Reserve documents here from now on.</p>
+        <div class="eyebrow">Announcement</div>
+        <h3 id="an" class="serif">Notice to the team</h3>
+        <p>The project folder structure (01–11) is now in place. Please file all Keturah Reserve documents here from now on.</p>
       </section>
     </aside>
   </div>
 </main>
 
-<footer><div class="wrap ft"><span>Keturah Reserve – Repository · Maintained by Keturah PMC Document Control</span><span>Controlled site – internal use only</span></div></footer>
+<footer><div class="wrap ft"><span>Keturah PMC · Document Control</span><span class="q">Rooted in heritage, growing into tomorrow.</span><span>Controlled site – internal use only</span></div></footer>
 
 <script>
 var B="https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents/";
@@ -201,9 +269,11 @@ var F=[
 ["10. Authority submissions & Approvals","DM, DCD, RTA, DEWA and other authority NOCs"],
 ["11. Handover & Closeout","Snags, as-builts, O&M manuals and closeout"]];
 var g=document.getElementById("folders");
-F.forEach(function(f){var a=document.createElement("a");a.className="tile";a.target="_top";a.href=B+encodeURIComponent(f[0]);
-a.innerHTML='<span class="ic"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F4A3D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span><span class="tn"></span><span class="td"></span></span>';
-a.querySelector(".tn").textContent=f[0];a.querySelector(".td").textContent=f[1];g.appendChild(a);});
+F.forEach(function(f){var a=document.createElement("a");a.className="f";a.target="_top";a.href=B+encodeURIComponent(f[0]);
+var m=f[0].match(/^(\d+)\.\s*(.*)$/);
+a.innerHTML='<span class="n"></span><span class="t"></span><span class="d"></span><span class="go">Open folder →</span>';
+a.querySelector(".n").textContent=m[1];a.querySelector(".t").textContent=m[2];a.querySelector(".d").textContent=f[1];g.appendChild(a);});
+var z=document.createElement('a');z.className='f all';z.target='_top';z.href='https://famdevelopmentscom.sharepoint.com/sites/KeturahReserve-Repository/Shared%20Documents';z.innerHTML='<span class="n">All</span><span class="t">Documents library</span><span class="d">Browse every project folder in one place</span><span class="go">Open library →</span>';g.appendChild(z);
 </script>
 </body>
 </html>
